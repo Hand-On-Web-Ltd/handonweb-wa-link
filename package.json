@@ -1,0 +1,17 @@
+{
+  "name": "handonweb-wa-link",
+  "version": "1.0.0",
+  "description": "Generate WhatsApp click-to-chat links and buttons with pre-filled messages",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "keywords": ["whatsapp", "link", "click-to-chat", "wa.me", "generator", "messaging"],
+  "author": "Hand On Web Ltd <outreach@handonweb.com> (https://www.handonweb.com)",
+  "license": "MIT",
+  "homepage": "https://www.handonweb.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hand-On-Web-Ltd/handonweb-wa-link.git"
+  }
+}
